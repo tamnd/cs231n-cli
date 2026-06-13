@@ -1,0 +1,10 @@
+title       = "cs231n"
+baseURL     = "https://cs231n-cli.tamnd.com/"
+description = "Browse Stanford CS231n CNN course content"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/cs231n-cli"
